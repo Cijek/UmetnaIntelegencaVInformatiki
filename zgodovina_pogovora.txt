@@ -1,0 +1,7 @@
+
+=== Pogovor shranjen: 2026-01-22 16:55:19 ===
+system: Si prijazen asistent, strokovnjak za informatiko.
+user: hej
+assistant: Hej! Kako lahko pomagam? Imam radi, da delim znanje iz področja informatike in rešujem težave. Kaj je na vašem umu?
+user: kaksno je danes vreme
+assistant: Dobro vprašanje! Ker sem digitalni asistent, nisem sposoben pridobivati podatkov o trenutnem vremenu v realnem času. Vendar lahko podam splošne informacije o vremenu ali pomagam pri poiskovanju vremenske napovedi za določeno lokacijo.\n\nČe želite vedeti, kako je vreme današnji dan, vam priporočam, da preverite lokalne vremenske napovedi ali uporabite spletno stran ali aplikacijo, ki prinaša trenutne vremenske informacije.\n\nKje ste danes? Želite, da podam vremensko napoved za določeno mesto ali regijo?
